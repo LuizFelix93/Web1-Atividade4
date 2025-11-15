@@ -1,0 +1,213 @@
+/* BOTÕES */
+.btn {
+  background-color: var(--cor-secundaria);
+  padding: var(--esp-2);
+  color: var(--cor-clara);
+  border-radius: var(--raio-borda);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  transition: 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.btn:hover {
+  background-color: var(--cor-destaque);
+  color: var(--cor-escura);
+}
+
+.btn:focus {
+  outline: 3px solid #ffdd57;
+  outline-offset: 3px;
+}
+
+/* BOTÃO DE CONTRASTE */
+.btn-contraste {
+  background: #333;
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-contraste:focus {
+  outline: 3px solid #ffdd57;
+  outline-offset: 3px;
+}
+
+/* CARDS */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--esp-3);
+}
+
+.card {
+  background: var(--fundo-card);
+  padding: var(--esp-3);
+  border-radius: var(--raio-borda);
+  box-shadow: var(--sombra-suave);
+}
+
+.card img {
+  width: 100%;
+  border-radius: var(--raio-borda);
+  margin-bottom: var(--esp-2);
+}
+
+/* TAGS */
+.tag {
+  background: var(--cor-primaria);
+  padding: 4px 10px;
+  color: white;
+  border-radius: 6px;
+  display: inline-block;
+  margin-right: 5px;
+  font-size: 0.85rem;
+}
+/* ===============================
+   BOTÕES PADRÃO
+================================ */
+.btn {
+  background-color: var(--cor-secundaria);
+  padding: var(--esp-2);
+  color: var(--cor-clara);
+  border-radius: var(--raio-borda);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.btn:hover {
+  background-color: var(--cor-destaque);
+  color: var(--cor-escura);
+}
+
+.btn:focus {
+  outline: 3px solid #ffdd57 !important;
+  outline-offset: 3px;
+}
+
+/* ===============================
+   BOTÃO DE ALTO CONTRASTE
+================================ */
+.btn-contraste {
+  background: #222;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn-contraste:hover {
+  background: #444;
+}
+
+.btn-contraste:focus {
+  outline: 3px solid #ffdd57 !important;
+  outline-offset: 3px;
+}
+
+/* Estilo automático em modo alto contraste */
+body.modo-alto-contraste .btn-contraste {
+  background: yellow;
+  color: black;
+  border-color: black;
+}
+
+/* ===============================
+   GRID DE CARDS
+================================ */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--esp-3);
+}
+
+/* ===============================
+   CARD
+================================ */
+.card {
+  background: var(--fundo-card);
+  padding: var(--esp-3);
+  border-radius: var(--raio-borda);
+  box-shadow: var(--sombra-suave);
+}
+
+.card img {
+  width: 100%;
+  border-radius: var(--raio-borda);
+  margin-bottom: var(--esp-2);
+}
+
+/* Acessibilidade */
+.card:focus-within {
+  outline: 3px solid #ffdd57;
+  outline-offset: 4px;
+}
+
+/* ===============================
+   TAGS DOS PROJETOS
+================================ */
+.tag {
+  background: var(--cor-primaria);
+  padding: 4px 10px;
+  color: #fff;
+  border-radius: 6px;
+  display: inline-block;
+  margin-right: 5px;
+  font-size: 0.85rem;
+}
+
+.tag:focus {
+  outline: 3px solid #ffdd57 !important;
+  outline-offset: 3px;
+}
+
+/* Modo alto contraste */
+body.modo-alto-contraste .tag {
+  background: yellow;
+  color: black;
+}
+
+/* ===============================
+   ALERTA SUCESSO
+================================ */
+.alert-success {
+  background: #d1fae5;
+  border: 1px solid #10b981;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Modo alto contraste */
+body.modo-alto-contraste .alert-success {
+  background: black;
+  border-color: yellow;
+  color: yellow;
+}
+
+.tag:focus {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 3px;
+}
+
+/* ALERTA SUCESSO */
+.alert-success {
+  background: #d1fae5;
+  border: 1px solid #10b981;
+  color: #065f46;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-weight: bold;
+}
